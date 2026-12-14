@@ -1,0 +1,11 @@
+services:
+  app:
+    image: annguyen0601/ai_jobsearch_group9:latest
+    ports:
+      - "8000:8000"
+      - "8501:8501"
+    env_file: .env
+    volumes:
+      - data:/app/data
+volumes:
+  data:
