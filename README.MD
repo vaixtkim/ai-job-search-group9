@@ -3,7 +3,7 @@
 FastAPI backend and Streamlit review UI for the multi-agent job search pipeline: search
 jobs, analyze them, match them against a CV, review a draft, approve it and export.
 
-Image: annguyen0601/ai_jobsearch_group9
+Image: https://hub.docker.com/repository/docker/annguyen0601/ai_jobsearch_group9
 
 ## Run
 
@@ -12,6 +12,11 @@ docker pull annguyen0601/ai_jobsearch_group9:latest
 docker run -d --name ai_jobsearch_group9 -p 8000:8000 -p 8501:8501 \
     -v ai_jobsearch_data:/app/data --env-file .env \
     annguyen0601/ai_jobsearch_group9:latest
+```
+or using our Docker compose:
+
+```bash
+docker compose up
 ```
 
 - Review UI: <http://localhost:8501>
